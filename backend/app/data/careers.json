@@ -1,0 +1,326 @@
+[
+  {
+    "career": "Business Analyst",
+    "domain": "Business",
+    "description": "Business Analysts bridge business needs and technology by analyzing problems, data and processes to support better decisions.",
+    "required_skills": {
+      "Communication": 7,
+      "SQL": 7,
+      "Excel": 7,
+      "Statistics": 7,
+      "Power BI": 6,
+      "Problem Solving": 8
+    },
+    "education": [
+      "B.Tech",
+      "BBA",
+      "B.Com",
+      "MBA"
+    ],
+    "roadmap": [
+      "Excel",
+      "Statistics",
+      "SQL",
+      "Power BI",
+      "Business Case Studies",
+      "Interview Preparation"
+    ],
+    "higher_education": [
+      "MBA",
+      "MBA Business Analytics",
+      "MS Business Analytics"
+    ]
+  },
+  {
+    "career": "Data Analyst",
+    "domain": "Analytics",
+    "description": "Turn structured data into insights that support better decisions.",
+    "required_skills": {
+      "SQL": 7,
+      "Statistics": 7,
+      "Excel": 7,
+      "Data Analysis": 8,
+      "Communication": 7
+    },
+    "education": [
+      "B.Tech",
+      "B.Sc",
+      "B.Com"
+    ],
+    "roadmap": [
+      "Excel",
+      "Statistics",
+      "SQL",
+      "Data Analysis",
+      "Power BI",
+      "Projects"
+    ],
+    "higher_education": [
+      "MS Business Analytics",
+      "MBA Business Analytics"
+    ]
+  },
+  {
+    "career": "Software Engineer",
+    "domain": "Technology",
+    "description": "Design, build, test and maintain reliable software products.",
+    "required_skills": {
+      "Programming": 8,
+      "Problem Solving": 8,
+      "Communication": 6,
+      "Mathematics": 5
+    },
+    "education": [
+      "B.Tech",
+      "BCA",
+      "MCA"
+    ],
+    "roadmap": [
+      "Programming",
+      "Data Structures",
+      "SQL",
+      "Software Project",
+      "Interview Preparation"
+    ],
+    "higher_education": [
+      "M.Tech",
+      "MS Computer Science"
+    ]
+  },
+  {
+    "career": "Data Scientist",
+    "domain": "Technology",
+    "description": "Use statistics, programming and machine learning to solve complex problems.",
+    "required_skills": {
+      "Programming": 8,
+      "Mathematics": 8,
+      "Statistics": 8,
+      "Data Analysis": 9
+    },
+    "education": [
+      "B.Tech",
+      "B.Sc",
+      "M.Tech"
+    ],
+    "roadmap": [
+      "Python",
+      "Statistics",
+      "SQL",
+      "Machine Learning",
+      "Projects"
+    ],
+    "higher_education": [
+      "MS Data Science",
+      "M.Tech AI"
+    ]
+  },
+  {
+    "career": "ML Engineer",
+    "domain": "Technology",
+    "description": "Build and deploy machine learning systems and production workflows.",
+    "required_skills": {
+      "Programming": 9,
+      "Mathematics": 8,
+      "Problem Solving": 8
+    },
+    "education": [
+      "B.Tech",
+      "M.Tech"
+    ],
+    "roadmap": [
+      "Python",
+      "Math",
+      "ML Fundamentals",
+      "Model Deployment",
+      "Projects"
+    ],
+    "higher_education": [
+      "M.Tech AI",
+      "MS AI"
+    ]
+  },
+  {
+    "career": "Product Manager",
+    "domain": "Business",
+    "description": "Guide products from user needs to successful outcomes.",
+    "required_skills": {
+      "Communication": 9,
+      "Leadership": 8,
+      "Business Knowledge": 8,
+      "Problem Solving": 8
+    },
+    "education": [
+      "B.Tech",
+      "BBA",
+      "MBA"
+    ],
+    "roadmap": [
+      "Product Fundamentals",
+      "User Research",
+      "Analytics",
+      "Product Case Studies"
+    ],
+    "higher_education": [
+      "MBA",
+      "MS Management"
+    ]
+  },
+  {
+    "career": "Financial Analyst",
+    "domain": "Finance",
+    "description": "Analyze financial information to support business and investment decisions.",
+    "required_skills": {
+      "Financial Analysis": 9,
+      "Excel": 8,
+      "Mathematics": 8,
+      "Communication": 7
+    },
+    "education": [
+      "B.Com",
+      "BBA",
+      "B.Tech"
+    ],
+    "roadmap": [
+      "Excel",
+      "Accounting",
+      "Financial Modeling",
+      "Valuation",
+      "Case Studies"
+    ],
+    "higher_education": [
+      "MBA Finance",
+      "M.Com",
+      "MS Finance"
+    ]
+  },
+  {
+    "career": "Marketing Executive",
+    "domain": "Marketing",
+    "description": "Plan and execute marketing initiatives using customer and market insights.",
+    "required_skills": {
+      "Communication": 8,
+      "Creativity": 8,
+      "Business Knowledge": 7,
+      "Data Analysis": 6
+    },
+    "education": [
+      "BBA",
+      "B.Com",
+      "B.Tech"
+    ],
+    "roadmap": [
+      "Marketing Basics",
+      "Customer Research",
+      "Digital Marketing",
+      "Analytics",
+      "Campaign Project"
+    ],
+    "higher_education": [
+      "MBA Marketing",
+      "MS Marketing"
+    ]
+  },
+  {
+    "career": "UI/UX Designer",
+    "domain": "Design",
+    "description": "Create intuitive, accessible and useful digital experiences.",
+    "required_skills": {
+      "Creativity": 9,
+      "Communication": 7,
+      "Problem Solving": 8
+    },
+    "education": [
+      "B.Des",
+      "B.Tech",
+      "BCA"
+    ],
+    "roadmap": [
+      "Design Principles",
+      "Figma",
+      "User Research",
+      "Prototyping",
+      "Portfolio"
+    ],
+    "higher_education": [
+      "M.Des",
+      "MS HCI"
+    ]
+  },
+  {
+    "career": "Research Scientist",
+    "domain": "Research",
+    "description": "Investigate questions systematically and communicate evidence-based findings.",
+    "required_skills": {
+      "Mathematics": 8,
+      "Problem Solving": 9,
+      "Communication": 7,
+      "Data Analysis": 8
+    },
+    "education": [
+      "B.Tech",
+      "B.Sc"
+    ],
+    "roadmap": [
+      "Research Methods",
+      "Statistics",
+      "Literature Review",
+      "Research Project"
+    ],
+    "higher_education": [
+      "M.Tech",
+      "MS",
+      "PhD"
+    ]
+  },
+  {
+    "career": "Cybersecurity Analyst",
+    "domain": "Technology",
+    "description": "Protect systems, applications and data from security threats.",
+    "required_skills": {
+      "Problem Solving": 8,
+      "Programming": 7,
+      "Communication": 6
+    },
+    "education": [
+      "B.Tech",
+      "BCA"
+    ],
+    "roadmap": [
+      "Networking",
+      "Linux",
+      "Security Fundamentals",
+      "Labs",
+      "Security Projects"
+    ],
+    "higher_education": [
+      "M.Tech Cybersecurity",
+      "MS Cybersecurity"
+    ]
+  },
+  {
+    "career": "Management Consultant",
+    "domain": "Business",
+    "description": "Solve strategic and operational problems for organizations.",
+    "required_skills": {
+      "Problem Solving": 9,
+      "Communication": 9,
+      "Leadership": 7,
+      "Business Knowledge": 8
+    },
+    "education": [
+      "B.Tech",
+      "BBA",
+      "B.Com"
+    ],
+    "roadmap": [
+      "Business Fundamentals",
+      "Problem Solving",
+      "Case Interviews",
+      "Projects"
+    ],
+    "higher_education": [
+      "MBA",
+      "MS Management"
+    ]
+  }
+]

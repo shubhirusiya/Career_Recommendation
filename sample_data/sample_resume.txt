@@ -1,0 +1,12 @@
+Aarav Sharma
+Email: aarav.example@email.com
+Education
+B.Tech Computer Science
+Skills
+Python, SQL, Excel, Power BI, data analysis, statistics, communication, Git
+Projects
+Built a sales dashboard using Python, SQL and Power BI. Cleaned datasets with pandas and created charts.
+Experience
+Data Analytics Intern — analyzed business metrics and presented findings.
+Certifications
+SQL Fundamentals
